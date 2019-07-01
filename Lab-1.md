@@ -38,6 +38,7 @@ Ramya Boyapati: 6
 
 **Code:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/1.1.PNG)
 
 **Output:**
 
