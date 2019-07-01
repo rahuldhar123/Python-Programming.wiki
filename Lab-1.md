@@ -113,3 +113,7 @@ b. Evaluate with silhouette score or other scores relevant for unsupervised appr
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.4.PNG)
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.5.PNG)
+
+**Conclusion:**
+
+We have understood and implemented the above mentioned concepts and created multiple regression and evaluated R2 and RMSE scores classified trained models like Naive Baye's,SVM and KNN and applied kmeans clustering and plotted them. 
