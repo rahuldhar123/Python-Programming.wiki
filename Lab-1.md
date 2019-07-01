@@ -102,6 +102,14 @@ b. Evaluate with silhouette score or other scores relevant for unsupervised appr
 
 **Code:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.2.PNG)
 
 **Output:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.4.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.5.PNG)
