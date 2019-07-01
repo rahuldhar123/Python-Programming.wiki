@@ -42,5 +42,26 @@ Ramya Boyapati: 6
 
 **Output:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/1.2.PNG)
 
+**Task-2:** Given a string, find the longest substrings without repeating characters along with the length as a tuple.
 
+**Code:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/2.1.PNG)
+
+**Output:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/2.2.PNG)
+
+**Task-3:**
+
+**Code:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/3.1.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/3.2.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/3.3.PNG)
+
+**Output:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/3.4.PNG)
