@@ -19,5 +19,27 @@ Ramya Boyapati: 6
 5. Naive Bayes, SVM and KNN implementation
 6. K-Means Clustering.
 
+**Requirements:**
+
+1. PyCharm IDE
+2. Python 3.7
+
+**Approaches/Methods:**
+ 
+1. Dynamic input method was used but not the static one's.
+
+2. Used numpy and pandas dataframe for data cleaning.
+
+3. Performed RMSE and R2 calculation for evaluating classification algorithms.
+
+**WorkFlow:**
+
+**Task-1:** Create a dictionary with keys as names and values as list of (subjects, marks)in sorted order with the given data.
+
+**Code:**
+
+
+**Output:**
+
 
 
