@@ -54,7 +54,19 @@ Ramya Boyapati: 6
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/2.2.PNG)
 
-**Task-3:**
+**Task-3:** Write a python program to create the following management systems. 
+
+1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)
+
+**Prerequisites:** 
+
+a. Your code should show inheritance at least once. 
+
+b. Your code should have one super call 
+
+c. Use at least one private data member in your code. 
+
+d. Create instances of all classes and show the relationship between them
 
 **Code:**
 
@@ -65,3 +77,31 @@ Ramya Boyapati: 6
 **Output:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/3.4.PNG)
+
+**Task-4:** Create Multiple Regression by choosing a dataset of your choice (again beforeevaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
+
+**Code:**
+
+**Output:**
+
+**Task-5:** Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features. 
+
+a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) 
+
+b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result.
+
+**Code:**
+
+**Output:**
+
+**Task-6:** Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn.
+
+a. Report which K is the best using the elbow method.
+
+b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)
+
+**Code:**
+
+
+**Output:**
+
