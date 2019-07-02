@@ -146,6 +146,22 @@ b. Evaluate with silhouette score or other scores relevant for unsupervised appr
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/6.5.PNG)
 
+**Contributions:**
+
+* Each team member contributed equally in the documentation and helped in search of datasets.
+
+**Rahul Dhamerla,8:**
+
+* Implemented logic for task 1 and task 3.
+ 
+* Implemented K-means Clustering(task-6)
+
+**Ramya Boyapati,6:**
+
+* Implemented logic for task-2.
+
+* Created Multiple Regression model(task-4) and implemented the trained classifier models like Naive baye's, SVM and KNN.
+
 **Conclusion:**
 
 We have understood and implemented the above mentioned concepts and created multiple regression and evaluated R2 and RMSE scores and classified trained models like Naive Baye's,SVM and KNN and applied kmeans clustering and plotted them. 
