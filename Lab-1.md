@@ -82,7 +82,19 @@ d. Create instances of all classes and show the relationship between them
 
 **Code:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.2.PNG)
+
 **Output:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.4.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.5(with EDA).PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.6(with EDA).PNG)
 
 **Task-5:** Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features. 
 
@@ -92,7 +104,21 @@ b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the
 
 **Code:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/5.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/5.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/5.3.PNG)
+
 **Output:**
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/5.4.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/5.5.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/5.6.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/5.7.PNG)
 
 **Task-6:** Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn.
 
