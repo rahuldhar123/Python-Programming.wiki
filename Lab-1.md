@@ -80,6 +80,8 @@ d. Create instances of all classes and show the relationship between them
 
 **Task-4:** Create Multiple Regression by choosing a dataset of your choice (again beforeevaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
 
+**Observation:** After applying EDA on the correlated values, we observed that there is slight increase in the R-squared value and the resulted in the decrease of Root Mean Square Error value.
+
 **Code:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.1.PNG)
@@ -101,6 +103,8 @@ d. Create instances of all classes and show the relationship between them
 a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) 
 
 b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result.
+
+**Observation:**
 
 **Code:**
 
@@ -125,6 +129,8 @@ b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the
 a. Report which K is the best using the elbow method.
 
 b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)
+
+**Observation:** After applying the elbow method , we observed the number of clusters as 3 and applied K-means clustering accordingly and then plotted it using the "mpg" and "year" columns. 
 
 **Code:**
 
