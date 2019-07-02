@@ -104,7 +104,7 @@ a. Perform exploratory data analysis on the data set (like Handling null values,
 
 b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result.
 
-**Observation:**
+**Observation:** For the choosen dataset, SVM classifier gave a better accuracy rate.
 
 **Code:**
 
