@@ -92,9 +92,9 @@ d. Create instances of all classes and show the relationship between them
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.4.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.5(with EDA).PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.5(with%20EDA).PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.6(with EDA).PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-1/screenshots/4.6(EDA).PNG)
 
 **Task-5:** Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features. 
 
