@@ -12,16 +12,46 @@ Ramya Boyapati: 6
 
 **Objective:** To implement below concepts:
 
+1. Implement the Linear Regression with any data set of your choice except the datasets being discussed in the class or source code. 
 
+a. Show the graph in TensorBoard
+
+b. Plot the loss and then change the below parameter and report your view how the result changes in each case
+
+a.learning rate
+
+b.batch size
+
+c.optimizer
+
+d.activation function
+
+2. Implement *Logistic Regression with any data set of your choice.
+
+a. Show the graph in Tensor Board
+
+b. Show the Loss in Tensor Board
+
+c. use score=model.evaluate(x_text,y_test)and then print(‘test accuracy’, score[1])to print the accuracy
+
+d. Change three hyper parameter and report how the accuracy changes
+
+3. Implement the text classification with CNN model on Spam text classification dataset or Reuters dataset.
+
+4. Implement the text classification with LSTM modelon Spam text classification dataset or Reuters dataset.
+
+5. Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results.
+
+6. Implement the image classification with CNN model, with a new dataset which is not used in the class.
 
 **Requirements:**
 
 1. PyCharm IDE
 2. Python 3.7
+3. Google Colab
 
 **Approaches/Methods:**
  
-
 **WorkFlow:**
 
 **Task-1:** 
