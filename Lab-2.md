@@ -34,17 +34,17 @@ a. Show the graph in Tensor Board
 
 b. Show the Loss in Tensor Board
 
-c. use score=model.evaluate(x_text,y_test)and then print(‘test accuracy’, score[1])to print the accuracy
+c. use score=model.evaluate(x_text,y_test)and then print(‘test accuracy’, score[1])to print the accuracy.
 
-d. Change three hyper parameter and report how the accuracy changes
+d. Change three hyper parameter and report how the accuracy changes.
 
-3. Implement the text classification with CNN model on Spam text classification dataset or Reuters dataset.
+3. Implement the text classification with CNN model on Spam text classification data set or Reuters data set.
 
-4. Implement the text classification with LSTM modelon Spam text classification dataset or Reuters dataset.
+4. Implement the text classification with LSTM model on Spam text classification data set or Reuters data set.
 
 5. Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based on your results.
 
-6. Implement the image classification with CNN model, with a new dataset which is not used in the class.
+6. Implement the image classification with CNN model, with a new data set which is not used in the class.
 
 **Requirements:**
 
@@ -168,7 +168,16 @@ The accuracy for LSTM model is higher compared to CNN model because we are dropp
 
 **Contributions:**
 
+Both of us contributed equally in the documentation and helped in search of datasets.
 
+Rahul Dhamerla:
+
+Implemented logistic regression, text classification with CNN model and image classification with CNN model.
+
+Boyapati Ramya:
+
+Implemented linear regression, text classification with LSTM model.
 
 **Conclusion:**
 
+We have understood and implemented the above mentioned concepts and created linear and logistic regression and evaluated the loss and accuracy and plotted them in tensorboard.
