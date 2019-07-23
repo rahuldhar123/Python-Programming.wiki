@@ -1,4 +1,4 @@
-                                       **Lab Assignment-1**
+                                       **Lab Assignment-2**
 
 **Team Members:**
 
@@ -10,7 +10,7 @@ Ramya Boyapati: 6
 
 **Introduction:** 
 
-In this lab assignment, we have implemented several deep learning tasks like text and image classificatn based on regression,CNN and LSTM. 
+In this lab assignment, we have implemented several deep learning tasks like text and image classificatn based on regression,CNN and LSTM. As we faced some issues in the laptop with memory, we have choosed google colab and executed. 
 
 **Objective:** To implement below concepts:
 
