@@ -118,13 +118,15 @@ Ramya Boyapati: 6
 
 **Code:**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/2.8.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/6.1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/2.8.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/6.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/6.3.PNG)
 
 **Output:**
 
-
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/6.4.PNG)
 
 **Contributions:**
 
