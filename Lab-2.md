@@ -170,11 +170,11 @@ The accuracy for LSTM model is higher compared to CNN model because we are dropp
 
 Both of us contributed equally in the documentation and helped in search of datasets.
 
-Rahul Dhamerla:
+**Rahul Dhamerla:**
 
 Implemented logistic regression, text classification with CNN model and image classification with CNN model.
 
-Boyapati Ramya:
+**Boyapati Ramya:**
 
 Implemented linear regression, text classification with LSTM model.
 
