@@ -28,18 +28,39 @@ Ramya Boyapati: 6
 
 **Code:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.1.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.2.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.3.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.4.PNG)
 
 **Output:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.5.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.6.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.7.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.8.PNG)
+
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.9.PNG)
 
 **Task-2:** 
+
 **Code:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/2.1.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/2.2.PNG)
 
 **Output:**
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.1.PNG)
 
+![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.1.PNG)
 
 **Task-3:** 
 
