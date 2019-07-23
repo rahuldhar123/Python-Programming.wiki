@@ -10,6 +10,8 @@ Ramya Boyapati: 6
 
 **Introduction:** 
 
+In this lab assignment, we have implemented several deep learning tasks like text and image classificatn based on regression,CNN and LSTM. 
+
 **Objective:** To implement below concepts:
 
 1. Implement the Linear Regression with any data set of your choice except the datasets being discussed in the class or source code. 
@@ -56,6 +58,8 @@ d. Change three hyper parameter and report how the accuracy changes
 
 **Task-1:** 
 
+For Linear Regression, we have used boston_housing dataset and showed the graph in tensorboard and plotted the loss by changing parameters like learning rate, increasing batch_size and using different optimizers like SGD and activation functions like Sigmoid,Softmax etc.
+
 **Code:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.1.PNG)
@@ -79,6 +83,8 @@ d. Change three hyper parameter and report how the accuracy changes
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/1.9.PNG)
 
 **Task-2:** 
+
+For Logistic Regression, we have used 'heart' dataset and showed the graph in tensorboard and plotted the loss by changing parameters like learning rate, increasing batch_size and using different optimizers like SGD and activation functions like Sigmoid,Softmax etc.
 
 **Code:**
 
@@ -104,6 +110,8 @@ d. Change three hyper parameter and report how the accuracy changes
 
 **Task-3:** 
 
+For text classification with CNN model, we have spam dataset. 
+
 **Code:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/3.1.PNG)
@@ -119,6 +127,8 @@ d. Change three hyper parameter and report how the accuracy changes
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/3.5.PNG)
 
 **Task-4:** 
+
+For text classification with LSTM model, we have used spam dataset.
 
 **Observation:** 
 
@@ -136,13 +146,11 @@ d. Change three hyper parameter and report how the accuracy changes
 
 **Task-5:**
 
-**Code:**
+Accuracy for text classification with CNN model is : 98%
 
+Accuracy for text classification with LSTM model is : 99%
 
-
-**Output:**
-
-
+The accuracy for LSTM model is higher compared to CNN model because we are dropping the features recurrently and due to cell state. LSTM is slow for which it gives different accuracies for each time the text is given as input, where it trains for each continuous text data feed. So, LSTM model is better for text classification compared to CNN.
 
 **Task-6:**
 
@@ -159,6 +167,7 @@ d. Change three hyper parameter and report how the accuracy changes
 ![](https://raw.githubusercontent.com/rahuldhar123/Python-Programming/master/Lab-2/screenshots/6.4.PNG)
 
 **Contributions:**
+
 
 
 **Conclusion:**
